@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Comfy T-Shirt",
+    "price": 499,
+    "image": "/images/comfy-tshirt.jpg",
+    "description": "Soft cotton T-shirt"
+  },
+  {
+    "id": 2,
+    "name": "Travel Mug",
+    "price": 299,
+    "image": "/images/travel-mug.jpg",
+    "description": "Insulated stainless mug"
+  },
+  {
+    "id": 3,
+    "name": "Backpack",
+    "price": 899,
+    "image": "/images/backpack.jpg",
+    "description": "Durable travel backpack"
+  },
+  {
+    "id": 4,
+    "name": "Notebook",
+    "price": 199,
+    "image": "/images/notebook.png",
+    "description": "Hardcover dotted notebook"
+  },
+  {
+    "id": 5,
+    "name": "Desk Lamp",
+    "price": 599,
+    "image": "/images/desklamp.jpg",
+    "description": "Modern adjustable desk lamp"
+  },
+  {
+    "id": 6,
+    "name": "Wireless Earbuds",
+    "price": 1299,
+    "image": "/images/wireless-earbuds.jpg",
+    "description": "Noise-cancelling Bluetooth earbuds"
+  }
+]
